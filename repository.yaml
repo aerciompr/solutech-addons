@@ -1,0 +1,6 @@
+# Repositório de complementos da Solutech Automação para o Home Assistant
+# (publicado em https://github.com/aerciompr/solutech-addons).
+# O código do Agente não fica aqui: o Instalador baixa do portal da Solutech, assinado.
+name: Solutech Automação
+url: https://github.com/aerciompr/solutech-addons
+maintainer: Solutech Automação

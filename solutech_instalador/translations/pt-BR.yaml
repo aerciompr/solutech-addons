@@ -1,0 +1,7 @@
+configuration:
+  codigo_instalacao:
+    name: Código de instalação
+    description: O código gerado no portal Solutech, no cliente (vale 24 horas e uma vez só).
+  url_orion:
+    name: Endereço do Orion
+    description: Não mude, a não ser que a Solutech peça.

@@ -1,0 +1,28 @@
+name: Instalador Solutech
+version: "0.2.2"
+slug: solutech_instalador
+description: Instala o Agente Solutech com o código de instalação do portal.
+url: https://github.com/aerciompr/solutech-addons/tree/main/solutech_instalador
+arch:
+  - aarch64
+  - amd64
+startup: once
+boot: manual
+init: false
+# Só para pedir o reinício do HA no fim (POST /core/restart do Supervisor).
+hassio_api: true
+hassio_role: homeassistant
+# A pasta de configuração do HA, montada em /homeassistant (escreve só
+# custom_components/solutech_agent, solutech-pacote/VERSAO-solutech_agent e solutech/instalador.json).
+# Anuncia o Agente ao HA ("Descobertos" em Dispositivos e serviços) depois de instalar.
+discovery:
+  - solutech_agent
+map:
+  - type: homeassistant_config
+    read_only: false
+options:
+  codigo_instalacao: ""
+  url_orion: "https://www.solutechautomacao.com.br"
+schema:
+  codigo_instalacao: password
+  url_orion: url

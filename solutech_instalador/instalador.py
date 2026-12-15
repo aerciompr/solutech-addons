@@ -29,7 +29,7 @@ import zipfile
 from pathlib import Path, PurePosixPath
 from urllib.parse import urlsplit
 
-VERSAO_INSTALADOR = "0.2.2"
+VERSAO_INSTALADOR = "0.2.5"
 PRODUTO = "solutech-agent"
 # Chave pública das versões Solutech (a mesma do custom_components/solutech_agent/assinatura.py).
 CHAVE_PUBLICA = "ShJQ/2euTJ704LqhgHAY6W4ID8PcMa6JP8zv+Au0sy4="

@@ -1,5 +1,5 @@
 name: Instalador Solutech
-version: "0.2.2"
+version: "0.2.5"
 slug: solutech_instalador
 description: Instala o Agente Solutech com o código de instalação do portal.
 url: https://github.com/aerciompr/solutech-addons/tree/main/solutech_instalador
